@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fc;font-family:Arial,sans-serif;color:#17213c}
+button{font:inherit;cursor:pointer}
+.app{max-width:650px;min-height:100vh;margin:auto;padding:18px 17px 35px;background:#f8f9ff}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{background:#172554;color:white;border-radius:13px;padding:10px;font-size:23px}
+.brand b{display:block;font-size:18px;color:#172554}
+.brand small{display:block;color:#8290a9;font-size:11px;margin-top:4px}
+.profile{background:white;border-radius:50%;padding:12px;font-size:20px}
+.hero{position:relative;overflow:hidden;padding:27px 22px;border-radius:25px;background:linear-gradient(135deg,#193d91,#713bd4);color:white;box-shadow:0 12px 28px #343c9630}
+.tag{font-size:10px;letter-spacing:1.5px;background:#ffffff25;padding:8px 11px;border-radius:20px}
+.hero h1{font-size:35px;line-height:1.18;margin:25px 0 12px}
+.hero p{font-size:15px;line-height:1.6;color:#e5eaff;max-width:85%}
+.heroBtn{position:relative;z-index:1;background:#ffd166;color:#24213c;border:0;border-radius:12px;padding:14px 17px;font-weight:bold;margin-top:12px}
+.heroEmoji{position:absolute;right:12px;bottom:12px;font-size:65px;opacity:.35}
+.sectionHead{margin:29px 2px 15px}
+.sectionHead h2{font-size:21px;margin:0 0 5px}
+.sectionHead p{font-size:13px;color:#8490a7;margin:0}
+.featureGrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.feature{position:relative;text-align:left;background:white;border:1px solid #e8ebf5;border-radius:18px;padding:16px 14px;min-height:150px;box-shadow:0 5px 15px #1725540a}
+.featureIcon{display:flex;width:47px;height:47px;align-items:center;justify-content:center;border-radius:14px;font-size:25px;margin-bottom:13px}
+.feature b{display:block;font-size:17px;color:#172554}
+.feature small{display:block;color:#8390a7;margin-top:6px;font-size:11px}
+.arrow{position:absolute;right:13px;top:15px;color:#8a91aa}
+.quote{margin-top:19px;padding:18px;border-radius:17px;background:#e9edff}
+.quote span{font-size:12px;color:#5144a2;font-weight:bold}
+.quote h3{font-size:16px;line-height:1.5;margin-bottom:0;color:#25336a}
+.back{border:0;background:#e4e9fa;color:#24376c;padding:12px 16px;border-radius:12px;font-weight:bold}
+.pageTitle{margin:25px 3px}
+.pageTitle h1{font-size:30px;margin-bottom:8px;color:#253c85}
+.pageTitle p{color:#8490a7;font-size:14px}
+.options button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:18px;margin:10px 0;border:1px solid #e5e9f4;background:white;border-radius:14px;color:#24345e;font-weight:bold}
+.options button span{color:#6048c9;font-size:20px}
+.chat,.answer{background:white;border:1px solid #e5e9f4;border-radius:17px;padding:17px;margin-top:20px}
+.chat textarea{width:100%;min-height:100px;border:1px solid #dce2ef;border-radius:12px;padding:12px;font:inherit;resize:vertical}
+.chat button{margin-top:10px;background:#354fbd;color:white;border:0;border-radius:11px;padding:13px 18px}
+.answer p{line-height:1.6;color:#59657d}
+footer{text-align:center;color:#8993a9;font-size:12px;margin-top:35px}
+footer span{color:#6048c9}
+@media(max-width:360px){.hero h1{font-size:29px}.feature{padding:13px;min-height:140px}}
